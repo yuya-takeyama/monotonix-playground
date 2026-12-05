@@ -37,8 +37,6 @@ jobs:
         with:
           dynamodb-table: monotonix-state
           dynamodb-region: ap-northeast-1
-          max-failures: 2
-          failure-cooldown: 10m
 
   test:
     name: ${{ matrix.job.context.label }}
